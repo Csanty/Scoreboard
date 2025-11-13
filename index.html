@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="score-sections">
+            <div>
+                <h3>HOME</h3>
+                <div class="scorebox">
+                    <div id="home-scr">0</div>
+                </div>
+                <div class="btn-bar">
+                    <button class="points-btn" onclick="add1home(); leader()">+1</button>
+                    <button class="points-btn" onclick="add2home(); leader()">+2</button>
+                    <button class="points-btn" onclick="add3home(); leader()">+3</button>
+                </div>
+            </div>
+                
+            <div>
+                <h3>GUEST</h3>
+                <div class="scorebox">
+                    <div id="guest-scr">0</div>
+                </div>
+                <div class="btn-bar">
+                    <button class="points-btn" onclick="add1guest(); leader()">+1</button>
+                    <button class="points-btn" onclick="add2guest(); leader()">+2</button>
+                    <button class="points-btn" onclick="add3guest(); leader()">+3</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="new-game">
+            <button onclick="newGame()">NEW GAME</button>
+        </div>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+</html>
